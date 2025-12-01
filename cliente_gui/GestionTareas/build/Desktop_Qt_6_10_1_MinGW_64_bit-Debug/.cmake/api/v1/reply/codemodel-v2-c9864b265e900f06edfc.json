@@ -1,0 +1,79 @@
+{
+	"configurations" : 
+	[
+		{
+			"directories" : 
+			[
+				{
+					"build" : ".",
+					"hasInstallRule" : true,
+					"jsonFile" : "directory-.-Debug-dffaf3d6f5fdb6f68a66.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.16"
+					},
+					"projectIndex" : 0,
+					"source" : ".",
+					"targetIndexes" : 
+					[
+						0,
+						1,
+						2
+					]
+				}
+			],
+			"name" : "Debug",
+			"projects" : 
+			[
+				{
+					"directoryIndexes" : 
+					[
+						0
+					],
+					"name" : "GestionTareas",
+					"targetIndexes" : 
+					[
+						0,
+						1,
+						2
+					]
+				}
+			],
+			"targets" : 
+			[
+				{
+					"directoryIndex" : 0,
+					"id" : "GestionTareas::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-GestionTareas-Debug-5a28a825f4b803686a6a.json",
+					"name" : "GestionTareas",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "GestionTareas_autogen::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-GestionTareas_autogen-Debug-1b08c2495230ee5e80d2.json",
+					"name" : "GestionTareas_autogen",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "GestionTareas_autogen_timestamp_deps::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-GestionTareas_autogen_timestamp_deps-Debug-c765e2c8bebc1b3d5487.json",
+					"name" : "GestionTareas_autogen_timestamp_deps",
+					"projectIndex" : 0
+				}
+			]
+		}
+	],
+	"kind" : "codemodel",
+	"paths" : 
+	{
+		"build" : "C:/Users/jleyv/Documents/GestionDeTareas/cliente_gui/GestionTareas/build/Desktop_Qt_6_10_1_MinGW_64_bit-Debug",
+		"source" : "C:/Users/jleyv/Documents/GestionDeTareas/cliente_gui/GestionTareas"
+	},
+	"version" : 
+	{
+		"major" : 2,
+		"minor" : 7
+	}
+}

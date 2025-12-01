@@ -1,0 +1,9 @@
+C:/Users/jleyv/Documents/GestionDeTareas/cliente_gui/GestionTareas/build/Desktop_Qt_6_10_1_MinGW_64_bit-Debug/CMakeFiles/GestionTareas.dir
+C:/Users/jleyv/Documents/GestionDeTareas/cliente_gui/GestionTareas/build/Desktop_Qt_6_10_1_MinGW_64_bit-Debug/CMakeFiles/edit_cache.dir
+C:/Users/jleyv/Documents/GestionDeTareas/cliente_gui/GestionTareas/build/Desktop_Qt_6_10_1_MinGW_64_bit-Debug/CMakeFiles/rebuild_cache.dir
+C:/Users/jleyv/Documents/GestionDeTareas/cliente_gui/GestionTareas/build/Desktop_Qt_6_10_1_MinGW_64_bit-Debug/CMakeFiles/list_install_components.dir
+C:/Users/jleyv/Documents/GestionDeTareas/cliente_gui/GestionTareas/build/Desktop_Qt_6_10_1_MinGW_64_bit-Debug/CMakeFiles/install.dir
+C:/Users/jleyv/Documents/GestionDeTareas/cliente_gui/GestionTareas/build/Desktop_Qt_6_10_1_MinGW_64_bit-Debug/CMakeFiles/install/local.dir
+C:/Users/jleyv/Documents/GestionDeTareas/cliente_gui/GestionTareas/build/Desktop_Qt_6_10_1_MinGW_64_bit-Debug/CMakeFiles/install/strip.dir
+C:/Users/jleyv/Documents/GestionDeTareas/cliente_gui/GestionTareas/build/Desktop_Qt_6_10_1_MinGW_64_bit-Debug/CMakeFiles/GestionTareas_autogen_timestamp_deps.dir
+C:/Users/jleyv/Documents/GestionDeTareas/cliente_gui/GestionTareas/build/Desktop_Qt_6_10_1_MinGW_64_bit-Debug/CMakeFiles/GestionTareas_autogen.dir
